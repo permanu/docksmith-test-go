@@ -1,3 +1,3 @@
-module docksmith-test-go
+module github.com/permanu/docksmith-test-go
 
-go 1.22
+go 1.23
